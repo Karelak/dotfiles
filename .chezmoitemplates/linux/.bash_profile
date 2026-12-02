@@ -1,7 +1,5 @@
-# pnpm to path
-export PNPM_HOME="$HOME/.local/share/pnpm"
 # local bins + cargo to path
-export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PNPM_HOME:$PATH"
+export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 # init .bashrc
 [ -f "$HOME/.bashrc" ] && . "$HOME/.bashrc"
 # add rbw as the ssh agent socket
