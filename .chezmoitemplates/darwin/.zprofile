@@ -12,3 +12,7 @@ path=("$HOME/.local/bin" "$HOME/.cargo/bin" $path)
 
 # use bitwarden's ssh agent
 export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"
+
+# Volta
+export VOLTA_HOME="$HOME/.volta"
+export PATH="$VOLTA_HOME/bin:$PATH"
