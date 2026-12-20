@@ -13,3 +13,4 @@ cursor-style-blink = false
 font-thicken = true
 font-family = 0xProto Nerd Font Mono
 macos-titlebar-style = native
+shell-integration-features = ssh-terminfo,ssh-env
